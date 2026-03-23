@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM y JavaScript</title>
+    <style>
+        #caja { border: 3px solid blue ; padding: 20px;}
+    </style>
+    <script type="text/javascript">
+        function cambiaTitulo (){
+            var titulo =
+            document.getElementById("titulo");
+            if (titulo.innerHTML=="Titulo inicial") {
+            titulo.innerHTML="Nuevo titulo";
+            } else {
+                titulo.innerHTML="Titulo inicial"
+            }
+            document.getElementById ("caja").innerHTML="Nuevo contenido"
+        }
+    </script>
+</head>
+<body>
+    <h1 id="titulo">Titulo inicial</h1>
+    <div id="caja">Contenido caja</div>
+    <button onclick="cambiaTitulo ()">Cambiar titulo</button>
+</body>
+</html>
